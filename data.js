@@ -134,10 +134,10 @@ const videoLibrary = [
     },
     {
         id: "v20",
-        title: "✈️Lahu Anak Kendaraan: Pesawat Rusak! Teknisi Perbaiki Mesin&Terbang Lagi",
+        title: "Singa Menerkam🦁 | Lagu Anak Ceria dan Edukatif",
         category: "Music",
-        youtubeId: "1F8VNQQH3QQ",
-        duration: "2.02"
+        youtubeId: "OOC45xGPp7Q",
+        duration: "2.20"
     },
     {
         id: "v21",
