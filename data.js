@@ -141,10 +141,10 @@ const videoLibrary = [
     },
     {
         id: "v21",
-        title: "Lagu Anak: Lihat Dulu Baru Naik Bus - Belajar Jenis Bus | KSG Kids",
+        title: "Lagu Anak Indonesia - Harimau Lagu Anak Terbaru",
         category: "Music",
-        youtubeId: "9CejZN1v0Fo",
-        duration: "3.10"
+        youtubeId: "qNZsZOVlEgc",
+        duration: "1.36"
     },
     {
         id: "v22",
