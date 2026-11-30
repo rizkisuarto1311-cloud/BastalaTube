@@ -17,13 +17,13 @@
 
 .desc-bottom-sheet {
     position: absolute;
-    bottom: 0; left: 0; width: 100%;
+    bottom: 25px; left: 0; width: 100%;
     background: #fff;
     border-radius: 16px 16px 0 0;
     padding: 20px;
     transform: translateY(100%);
     transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
-    height: 10.95vh;
+    height: calc(70.95vh - 25px);
     overflow-y: auto;
     display: flex;
     flex-direction: column;
