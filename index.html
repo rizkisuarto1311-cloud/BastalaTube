@@ -4,24 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
-    <link rel="stylesheet" href="style-kids.css">
-    <title>NaBasTala</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/categories.css">
+    <link rel="stylesheet" href="css/sidebar.css">
+    <link rel="stylesheet" href="css/search.css">
+    <link rel="stylesheet" href="css/video-grid.css">
+    <link rel="stylesheet" href="css/main-content.css">
+    <link rel="stylesheet" href="css/bottom-nav.css">
+    <link rel="stylesheet" href="css/player.css">
+    <link rel="stylesheet" href="css/video-detail.css">
+    <link rel="stylesheet" href="css/description.css">
+    <link rel="stylesheet" href="css/shorts.css">
+    <title>BasTube</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="manifest" href="manifest.json">
     <link rel="apple-touch-icon" href="logo.png">
   </head>
   
-  <body>    
-    
-    <header class="main-header" id="header">
-      
+  <body>
+    <header class="main-header" id="header">  
       <nav class="top-nav" id="topNav">
         <div class="logo-section">
-          <img src="logo.png" class="app-logo">
-          <span class="brand-name">BasTala
-          </span>
+          <img src="logo/logo.png" class="app-logo">
+          <img src="logo/name.png" class="brand-name" id="brandImg" alt="BasTube">
         </div>
 
         <div class="top-icon">
@@ -34,8 +42,13 @@
         </div>
       </nav>
       
-    <! ==== CATEGORY ==== >
+    <!-- CATEGORY -->
       <div class="categories" id="category">
+        <div class="menu-container">
+          <button class="menu-category" id="hamburgerBtn">
+            <i class="bi bi-compass icon"></i>
+          </button>
+        </div>
         <button class="chip active">Semua</button>
         <button class="chip">Belajar</button>
         <button class="chip">Musik</button>
@@ -47,7 +60,7 @@
       </div>
     </header>
     
-    <! === KETIKA ICON SEARCH DI KLIK ==== >
+    <!-- KETIKA ICON SEARCH DI KLIK -->
    <div class="search-overlay" id="searchOverlay">
      <div class="search-container">
         <i class="bi bi-arrow-left icon" id="closeSearch"></i>
@@ -89,7 +102,7 @@
 
          <div class="channel-bar">
            <div class="channel-left">
-             <img src="ayah.jpg" class="channel-img">
+             <img src="logo/profil.webp" class="channel-img">
              <div class="channel-name">
                <h3>Koleksi Ayah Bunda</h3>
                <span>9.2jt Subscriber</span>
@@ -118,11 +131,11 @@
            </div>
 
            <div class="comment-body">
-             <img src="MAMA.JPG" class="user-pfp" id="commentUserImg">
+             <img src="logo/user.jpg" class="user-pfp" id="commentUserImg">
            <div class="comment-content">
              <p id="commentText">Wah videonya bagus sekali, anak saya suka!</p>
            </div>
-</div>
+          </div>
 
          </div>
 
@@ -133,18 +146,105 @@
 
      <div class="video-grid" id="videoFeed"></div>
    </main>
-    
-    
-  <! === NAVIGASI BAWAH ==== >
-   <nav class="bottom-nav" id="bottomNav">
-     <div class="nav-item active">
-       <i class="bi bi-house-door-fill"></i>
-       <span>Beranda</span>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- SIDEBAR: Menu yang meluncur dari kiri -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <img src="logo/logo.png" class="sidebar-logo" alt="logo Bastala">
+        <img src="logo/name.png" class="sidebar-brand" alt="BasTube">
      </div>
-     
-     <div class="nav-item">
-       <i class="bi bi-play-btn"></i>
-       <span>Shorts</span>
+
+      <div class="sidebar-menu">
+        <a href="#" class="menu-item"><i class="bi bi-music-note-list icon-sidebar"></i>Musik</a>
+        <a href="#" class="menu-item"><i class="bi bi-film icon-sidebar"></i>Film</a>
+        <a href="#" class="menu-item"><i class="bi bi-collection-play icon-sidebar"></i>Tangga Lagu</a>
+        <a href="#" class="menu-item"><i class="bi bi-clock-history icon-sidebar"></i>Game</a>
+        <a href="#" class="menu-item"><i class="bi bi-body-text icon-sidebar"></i>Dapat dimainkan</a>
+        <a href="#" class="menu-item"><i class="bi bi-coin icon-sidebar"></i>Langganan</a>
+        <hr class="divider">
+        <a href="#" class="menu-item">
+          <img src="img/premium.png" class="menu-img" alt="premium">BasTube Premium</a>
+        <a href="#" class="menu-item">
+          <img src="img/studio.png" class="menu-img" alt="studio">BasTube Studio</a>
+        <a href="#" class="menu-item">
+          <img src="img/music.png" class="menu-img" alt="music">BasTube Music</a>
+        <a href="#" class="menu-item">
+          <img src="img/kids.png" class="menu-img" alt="kids">BasTube Kids</a>
+        <a href="#" class="menu-item">
+          <img src="img/crate.png" class="menu-img" alt="crete">BasTube Create</a>
+      </div>
+      <div class="sidebar-footer">
+          <span>Kebijakan Privasi</span> • <span>Persyaratan Layanan</span>
+      </div>
+    </aside>
+
+<!-- HALAMAN SHORTS -->
+<div id="shortsPage" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100vh; background: #000; z-index: 9999;">
+  <div id="shortsContainer" class="shorts-container"></div>
+  
+  <!-- Overlay UI Custom -->
+  <div class="shorts-overlay">
+    
+    <!-- Top Bar -->
+    <div class="shorts-top-bar">
+      <i class="bi bi-search"></i>
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Tombol Aksi Kanan (Like, Komen, dll) -->
+    <div class="shorts-actions">
+      <div class="shorts-btn">
+        <i class="bi bi-heart" style="color: #fff;"></i>
+        <span id="shortLikeCount">18 rb</span>
+      </div>
+      <div class="shorts-btn">
+        <i class="bi bi-chat-square-text"></i>
+        <span>113</span>
+      </div>
+      <div class="shorts-btn">
+        <i class="bi bi-bookmark"></i>
+        <span>Simpan</span>
+      </div>
+      <div class="shorts-btn">
+        <i class="bi bi-reply"></i>
+        <span>Bagikan</span>
+      </div>
+      
+      <!-- Piringan Musik -->
+      <div class="music-disc-container">
+        <img src="logo/profil.webp" alt="Cover">
+      </div>
+    </div>
+
+    <!-- Info Kiri Bawah (Channel, Judul, Lagu) -->
+    <div class="shorts-info">
+      <div class="shorts-channel">
+        <img src="logo/profil.webp" class="shorts-channel-img">
+        <span class="shorts-channel-name" id="shortChannelName">@KoleksiAyahBunda</span>
+        <button class="shorts-sub-btn">Subscribe</button>
+      </div>
+      <p class="shorts-title" id="shortTitle">Judul Video</p>
+      <div class="shorts-music">
+        <i class="bi bi-music-note-beamed"></i>
+        <marquee id="shortMusicText">Lagu Original</marquee>
+      </div>
+    </div>
+
+  </div>
+</div>
+    
+  <!-- NAVIGASI BAWAH -->
+  <nav class="bottom-nav" id="bottomNav">
+     <div class="nav-item active" id="navHomeBtn" style="cursor: pointer;">
+        <i class="bi bi-house-door-fill"></i>
+        <span>Beranda</span>
+     </div>
+  
+     <div class="nav-item" id="navShortsBtn" style="cursor: pointer;">
+        <i class="bi bi-play-btn"></i>
+        <span>Shorts</span>
      </div>
      
      <div class="plus-btn">
@@ -158,31 +258,27 @@
      
      <div class="nav-item">
        <div class="user-avatar-container">
-         <img src="ayah.jpg" alt="Profil" class="user-avatar-img">
+         <img src="logo/profil.webp" alt="Profil" class="user-avatar-img">
        </div>
        <span>Anda</span>
      </div>
    </nav>
     
-   <script src="data.js"></script>
-   <script src="daftarkomentar.js"></script> 
-   <script src="https://www.youtube.com/iframe_api"></script>
-   <script src="script_kids.js"></script>
 
-<!-- PANEL SELENGKAPNYA (POP-UP YOUTUBE STYLE) -->
-<div id="descriptionOverlay" class="desc-overlay">
-  <div class="desc-bottom-sheet">
-    <div class="desc-drag-handle"></div>
-    <i class="bi bi-x-lg desc-close" id="closeDescBtn"></i>
+   <!-- PANEL SELENGKAPNYA (POP-UP YOUTUBE STYLE) -->
+   <div id="descriptionOverlay" class="desc-overlay">
+     <div class="desc-bottom-sheet">
+       <div class="desc-drag-handle"></div>
+       <i class="bi bi-x-lg desc-close" id="closeDescBtn"></i>
+       
+      <!-- 1. Judul Video -->
+      <h2 id="fullDescTitle" class="desc-title">Judul Video</h2>
     
-    <!-- 1. Judul Video -->
-    <h2 id="fullDescTitle" class="desc-title">Judul Video</h2>
-    
-    <!-- 2. Info Channel -->
-    <div class="desc-channel-info">
-      <img src="ayah.jpg" alt="Channel" class="desc-channel-img">
-      <span class="desc-channel-name">Koleksi Ayah Bunda</span>
-    </div>
+     <!-- 2. Info Channel -->
+     <div class="desc-channel-info">
+       <img src="logo/profil.webp" alt="Channel" class="desc-channel-img">
+       <span class="desc-channel-name">Koleksi Ayah Bunda</span>
+     </div>
 
     <!-- 3. Baris Statistik (BARU) -->
     <div class="desc-stats-row">
@@ -235,6 +331,33 @@
 
   </div>
 </div>
+
+<!-- Data dulu -->
+<script src="data.js"></script>
+<script src="comment.js"></script>
+<script src="shortsdata.js"></script>
     
-  </body>
+<!-- State & helper -->
+<script src="script/state.js"></script>
+<script src="script/utils.js"></script>
+<script src="script/deskripsi.js"></script>   
+<script src="script/ui.js"></script>
+<script src="script/brandImg.js"></script>
+<script src="script/sidbar.js"></script>
+
+<!-- Fitur UI -->
+<script src="script/video-render.js"></script>
+<script src="script/video-detail.js"></script>
+<script src="script/home-feed.js"></script>
+<script src="script/nav.js"></script>
+<script src="script/search.js"></script>
+<script src="script/bottom-sheet.js"></script>
+<script src="script/shorts.js"></script>
+
+<!-- SW & init terakhir -->
+<script src="script/sw-register.js"></script>
+<script src="script/main.js"></script>
+<script src="https://www.youtube.com/iframe_api"></script>
+    
+ </body>
 </html>

@@ -64,147 +64,147 @@ const videoLibrary = [
     },
     {
        id: "v10",
-       title: "Akulah Trex - Lagu Anak dan Balita Indonesia|- Kinderflix Music",
+       title: "Akulah Trex - Lagu Anak dan Balita Indonesia",
        category: "Musik",
        youtubeId: "RAp0xNInj2k",
        duration: "2.20"
     },
     {
         id: "v11",
-        title: "Ekskavator - Lagu Anak dan Balita Indonesia | Kinderflix Muaic",
+        title: "Ekskavator - Lagu Anak dan Balita Indonesia",
         category: "Musik",
         youtubeId: "XNIayru07Jk",
         duration: "2.17"
     },
     {
         id: "v12",
-        title: "SENG EP.05 - Kenapa Kita Bisa Senang? | 3 Menit | Berani Mencoba |🌟ANIMASI EDUKASI ANAK DARI AHLINYA",
+        title: "Kenapa Kita Bisa Senang - Dongeng Anak dan Balita Indonesia",
         category: "Dongeng",
         youtubeId: "--sqT5Wfyws",
         duration: "3.22"
     },
     {
         id: "v13",
-        title: "SENG EP.04 - Kenapa Kita Bisa Marah? | 4 Menit | Atasi Tantrum |🌟ANIMASI EDUKASI ANAK DARI AHLINYA",
+        title: "Kenapa Kita Bisa Marah - Donegeng Anak dan Balita Indonesia",
         category: "Dongeng",
         youtubeId: "CayUvS0HKmk",
         duration: "3.45"
     },
     {
         id: "v14",
-        title: "Mari Berhitung - Lagu Anak dan Balita Indonesia | Original Song - Kinderflix Music",
+        title: "Mari Berhitung - Lagu Anak dan Balita Indonesia",
         category: "Musik",
         youtubeId: "MoeK5-SF5tM",
         duration: "1.31"
     },
     {
        id: "v15",
-       title: "Beruang - Lagu Anak dan Balita Indonesia | Original Song - Kinderflix Music",
+       title: "Beruang - Lagu Anak dan Balita Indonesia",
        category: "Musik",
        youtubeId: "xVJCWdD1nyo",
        duration: "1.38"
     },
     {
         id: "v16",
-        title: "SANG- Lagu Anak Medley Seru | Paman Datang - Hati Gembira - Lagu Baik - Bintang Kejora - Cemara",
+        title: "Paman Datang - Lagu Anak dan Balita Indonesia",
         category: "Musik",
         youtubeId: "KFfDtJf4USs",
         duration: "10.13"
     },
     {
         id: "v17",
-        title: "Laba-Laba Kecil - Lagu Anak dan Balita Indonesia | Kinderflix Music",
+        title: "Laba-Laba Kecil - Lagu Anak dan Balita Indonesia",
         category: "Musik",
         youtubeId: "F4lVmicSOm4",
         duration: "1.05"
     },
     {
         id: "v18",
-        title: "Menanan Jagung | Petualangan Lala Ciko | Kastari Sentra",
+        title: "Menanan Jagung - Dongeng Anak dan Balita Indonesia",
         category: "Dongeng",
         youtubeId: "udyNp6jc_rI",
         duration: "2.31"
     },
     {
         id: "v19",
-        title: "Triceratops - Lagu Anak dan Balita Indonesia | Original Song - Kinderflix Music",
+        title: "Triceratops - Lagu Anak dan Balita Indonesia",
         category: "Musik",
         youtubeId: "ajfSU3zM-v8",
         duration: "2.29"
     },
     {
         id: "v20",
-        title: "Singa Menerkam🦁 | Lagu Anak Ceria dan Edukatif",
-        category: "Music",
-        youtubeId: "OOC45xGPp7Q",
-        duration: "2.20"
+        title: "Pesawat Militer - Dongeng Anak dan Balita Indonesia",
+        category: "Dongeng",
+        youtubeId: "ql8knTCBNDk",
+        duration: "1.44"
     },
     {
         id: "v21",
-        title: "Lagu Anak Indonesia - Harimau Lagu Anak Terbaru",
-        category: "Music",
-        youtubeId: "qNZsZOVlEgc",
-        duration: "1.36"
+        title: "Menyusun Menara - Dongeng Anak dan Balita Indonesia",
+        category: "Dongeng",
+        youtubeId: "9TJJeythKYA",
+        duration: "1.40"
     },
     {
         id: "v22",
-        title: "Tanam Pohon🌱Lagu Menanam Pohon + Lirik | Lagu Anak Indonesia | Tanya & Teman",
-        category: "Music",
-        youtubeId: "tfnMmUyOyqY",
-        duration: "2.48."
+        title: "Huruf ABCDEF - Dongeng Anak dan Balita Indonesia",
+        category: "Dongeng",
+        youtubeId: "9TJJeythKYA",
+        duration: "1.38."
     },
     {
         id: "v23",
-        title: "GARUDA PANCASILA | Diva Bernyanyi | Lagu Anak Chanel",
+        title: "Garuda Pancasila - Lagu Anak dan Balita Indonesia",
         category: "Musik",
-        youtubeId: "kbHFU-tzI1c",
-        duration: "2.43"
+        youtubeId: "OTyVK-sUBIw",
+        duration: "2.07"
     },
     {
         id: "v24",
-        title: "EKSKAVATOR, BULDOZER, CRANE! 🚜 Mengenal Semua Alat Berat Keren | Edukasi Anak anak",
+        title: "Eksavator, Buldozer Dan Crane - Lagu Anak dan Balita Indonesia",
         category: "Musik",
         youtubeId: "3mxE2PYt64Q",
         duration: "4.21"
     },
     {
         id: "v25",
-        title: "Mengenal Aneka Pekerjaan | Belajar tentang Profesi | BaLiTa - Baba Lili Tata",
+        title: "Mengenal Aneka Pekerjaan - Belajar Anak dan Balita Indonesia",
         category: "Belajar",
         youtubeId: "2P7fdh2bzD4",
         duration: "5.23"
     },
     {
         id: "v26",
-        title: "Macam-Macam Profesi 👩‍⚕️🚒 | Lagu Edukasi Anak Kenal Pekerjaan | Luri & Nico | LURNIC",
+        title: "Profesi Pekerjaan - Lagu Anak dan Balita Indonesia",
         category: "Musik",
-        youtubeId: "FxiZIPwvCqQ",
-        duration: "1.41"
+        youtubeId: "BlZ6VzOB_54",
+        duration: "2.57"
     },
     {
         id: "v27",
-        title: "MENGENAL WARNA ❤️ Balon Berwarna-warni Untuk Balita",
+        title: "Mengenal Warna - Belajar Anak dan Balita Indonesia",
         category: "Belajar",
         youtubeId: "iyrZ6LcZ09w",
         duration: "4.13"
     },
     {
         id: "v28",
-        title: "5 Dino Berlari - Lagu Anak dan Balita Indonesia | Kinderflix Music",
+        title: "5 Dino Berlari - Lagu Anak dan Balita Indonesia",
         category: "Musik",
         youtubeId: "eLixUKODgEo",
-        duration: "2.28"
+        duration: "2.14"
     },
     {
         id: "v29",
-        title: "Menghitung Buah | Belajar Berhitung | Kartun Anak | BaLiTa",
-        category: "Belajar",
-        youtubeId: "PKkX53tmlS8",
-        duration: "4.29"
+        title: "Prosotan Pelangi Tayo - Lagu Anak dan Balita Indonesia",
+        category: "Musik",
+        youtubeId: "_zoVtSS3cwA",
+        duration: "50.12"
     },
     {
         id: "v30",
-        title: "Teletubbies Bahasa Indonesia || Benda - Sarapan - Tetap Sehat | Komplikasi Kartun Lucu BARU 2021",
+        title: "Teletubbies Bahasa Indonesia || Benda, Sarapan, Tetap Sehat || Komplikasi Kartun Lucu Baru 2021",
         category: "Kartun",
         youtubeId: "8x_5Hkwz7Wk",
         duration: "37.36"
@@ -225,80 +225,80 @@ const videoLibrary = [
     },
     {
         id: "v33",
-        title: "Menanam Jagung di Kebun Kita🌽🎵 - Lagu Anak Belajar Bertani | Lagu Anak Ceria & Edukatif Animasi 3D",
+        title: "Angkat Telepon - Lagu Anak dan Balita Indonesia",
         category: "Musik",
-        youtubeId: "xwuBvWDWo3A",
-        duration: "2.33"
+        youtubeId: "4uSO1cvIgUE",
+        duration: "1.34"
     },
     {
         id: "v34",
-        title: "Tik Tik Bunyi Hujan - Lagu Anak Anak - Lagu Anak & Balita Paling Viral Terbaru",
+        title: "Ular Di Semak-Semak - Lagu Anak dan Balita Indonesia",
         category: "Musik",
-        youtubeId: "Cinns8Fivm8",
-        duration: "2.11"
+        youtubeId: "6Us37K_qFo0",
+        duration: "1.33"
     },
     {
         id: "v35",
-        title: "Selamat Tidur - Lagu Anak dan Balita Indonesia | Original Song - Kinderflix Music",
+        title: "Selamat Tidur - Lagu Anak dan Balita Indonesia",
         category: "Musik",
         youtubeId: "QAabWkGky2M",
         duration: "1.39"
     },
     {
         id: "v36",
-        title: "🚆Lagu Anak Profesi | Aku Jadi Masinis Kereta Api Indonesia",
+        title: "Kelinci - Lagu Anak dan Balita Indonesia",
         category: "Musik",
-        youtubeId: "BlZ6VzOB_54",
-        duration: "2.57"
+        youtubeId: "iQveewJMQB4",
+        duration: "1.56"
     },
     {
         id: "v37",
-        title: "Bermain Layang-Layang🎏Lagu Anak Ceria dan Edukatif Indonesia | UnaStoryLand",
+        title: "Brachiosaurus - Lagu Anak dan Balita Indonesia",
         category: "Musik",
-        youtubeId: "vZQvSnxqed4",
-        duration: "2.43"
+        youtubeId: "rljhrthVcqg",
+        duration: "1.55"
     },
     {
         id: "v38",
-        title: "Spinosaurus Vs TRex - Lagu Anak dan Balita Indonesia | Priginal Song - Kinderflix Music",
+        title: "Spinosaurus Vs TRex - Lagu Anak dan Balita Indonesia",
         category: "Musik",
         youtubeId: "jyrucA5oXPM",
         duration: "1.55"
     },
     {
         id: "v39",
-        title: "🐻KRING KRING ADA SEPEDA🚲 | Lagu Anak Lucu & Seru 😺Baby Bear Jatuh!😯✨",
+        title: "3 Kata Ajaib - Lagu Anak dan Balita Indonesia",
         category: "Musik",
-        youtubeId: "OgivdllR0-Y",
-        duration: "1.11"
+        youtubeId: "OQj_lMWPyiA",
+        duration: "1.37"
     },
     {
         id: "v40",
-        title: "2 Dino Kuat - Lagu Anak dan Balita Indonesia | Original Song - Kinderflix Music",
+        title: "2 Dino Kuat - Lagu Anak dan Balita Indonesia",
         category: "Musik",
         youtubeId: "SZLfD1DLGnM",
         duration: "2.04"
     },
     {
         id: "v41",
-        title: "KEPALA PUNDAK LUTUT KAKI🎵Lagu Anak Indonesia Terpopuler | Animasi 3D Kartun Lucu | Nursery Rhymes",
+        title: "Ayo Menyanyi - Lagu Anak dan Balita Indonesia",
         category: "Musik",
-        youtubeId: "HtCZTZYpzSU",
-        duration: "3.14"
+        youtubeId: "mC5NdmijIxo",
+        duration: "2.30"
     },
     {
         id: "v42",
-        title: "🎶Roda-Roda Alat Berat Berputar🚍Lagu Anak Lucu | KSG Lagu Populer",
+        title: "Hewan Laut - Lagu Anak dan Balita Indonesia",
         category: "Musik",
-        youtubeId: "pWXjd2V3E8w",
-        duration: "2.09"
+        youtubeId: "M23Aalh928U",
+        duration: "2.16"
     },
     {
         id: "v43",
-        title: "🎵Alat Berat Main Lumpur! Byur-Byut Mandi Busa | Lagu Anak KSG KIDS",
+        title: "Mana Hewan - Lagu Anak dan Balita Indonesia",
         category: "Musik",
         youtubeId: "GO9hqm9W1PI",
-        duration: "1.55"
+        duration: "1.48"
     },
     {
         id: "v44",
@@ -309,10 +309,10 @@ const videoLibrary = [
     },
     {
         id: "v45",
-        title: "Baby Shark Dance | Menyanyi dan Dance! | Lagu hewan | PINKFONG Lagu untuk Anak-anak",
+        title: "Jenis Hiu - Lagu Anak dan Balita Indonesia",
         category: "Musik",
-        youtubeId: "XqZsoesa55w",
-        duration: "2.16"
+        youtubeId: "nFt2S5e5UUI",
+        duration: "2.04"
     },
     {
         id: "v46",
@@ -859,6 +859,11 @@ const videoLibrary = [
         duration: "7.54"
     },
 ];
+
+// Helper untuk cari video berdasarkan id internal
+function getVideoById(id) {
+  return videoLibrary.find(v => v.id === id);
+}
 
 // Acak video
 videoLibrary.sort(() => Math.random() - 0.5);
