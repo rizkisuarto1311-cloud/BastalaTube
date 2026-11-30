@@ -1,0 +1,160 @@
+/* Container Video */
+.shorts-container {
+  width: 100%;
+  height: 100%;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Item Video */
+.short-item {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  scroll-snap-align: start;
+  background: #000;
+}
+
+/* Video Fullscreen */
+.short-item video, 
+.short-item iframe {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: auto;
+}
+
+/* ==== UI OVERLAY ==== */
+.shorts-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* Biarkan tap tembus ke video */
+  z-index: 10000;
+}
+
+/* Top Bar */
+.shorts-top-bar {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: white;
+  display: flex;
+  gap: 15px;
+  font-size: 15px;
+  pointer-events: auto;
+  filter: drop-shadow(1px 1px 2px #000);
+}
+
+/* Tombol Kanan */
+.shorts-actions {
+  position: absolute;
+  right: 12px; bottom: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  pointer-events: auto;
+}
+.shorts-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: white;
+  cursor: pointer;
+}
+.shorts-btn i {
+  font-size: 32px;
+  filter: drop-shadow(1px 1px 2px #000);
+}
+.shorts-btn span {
+  font-size: 12px;
+  font-weight: 600;
+  text-shadow: 1px 1px 2px #000;
+}
+
+/* Info Kiri Bawah */
+.shorts-info {
+  position: absolute;
+  left: 15px;
+  bottom: 90px;
+  width: calc(100% - 85px); /* KUNCI: Kurangi 85px agar tidak menabrak tombol kanan */
+  color: white;
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.shorts-channel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.shorts-channel-img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.5);
+}
+.shorts-channel-name {
+  font-size: 15px;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px #000;
+}
+.shorts-sub-btn {
+  background: white;
+  color: black;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+.shorts-title {
+  font-size: 14px;
+  line-height: 1.4;
+  text-shadow: 1px 1px 2px #000;
+}
+.shorts-music { 
+  display: flex;
+  align-items: center;
+  gap: 8px; 
+  background: rgba(255,255,255,0.1);
+  padding: 6px 12px;
+  border-radius: 20px; 
+  font-size: 12px;
+  width: max-content;
+  max-width: 100%;
+}
+.shorts-music marquee {
+  width: 150px;
+}
+
+/* Piringan Musik */
+.music-disc-container {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 4px solid #333;
+  overflow: hidden;
+  animation: spin 4s linear infinite;
+  animation-play-state: paused;
+  box-shadow: 0 0 10px rgba(0,0,0,0.6);
+  margin-top: 5px;
+  pointer-events: auto;
+}
+.music-disc-container.playing {
+  animation-play-state: running;
+}
+.music-disc-container img {
+  width: 100%;
+  height: 100%; object-fit: cover; 
+}
+@keyframes spin { 
+  100% { transform: rotate(360deg); } 
+}

@@ -1,0 +1,308 @@
+/* =========================================================
+   CUSTOM VIDEO PLAYER CONTROLS
+   ========================================================= */
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #000;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.video-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px 15px;
+    opacity: 0;
+    transition: opacity 0.3s;
+    z-index: 15;
+    pointer-events: none;
+    color: white;
+}
+.video-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.video-overlay:active {
+    -webkit-tap-highlight-color: transparent;
+}
+.video-overlay:not(.active) * {
+    pointer-events: none !important;
+}
+
+/* --- Overlay Top / Top Right --- */
+.overlay-top {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-top: 8px;
+}
+
+.top-right {
+  display: flex;
+  gap: 18px;
+  font-size: 25px;
+}
+
+
+/* --- Quality Menu --- */
+.quality-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+#qualityBtn {
+    cursor: pointer;
+}
+.quality-menu {
+    position: absolute;
+    top: 35px;
+    right: 0;
+    width: 130px;
+    background: rgba(20, 20, 20, 0.96);
+    border-radius: 10px;
+    padding: 8px 0;
+    display: none;
+    flex-direction: column;
+    z-index: 999999;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+.quality-menu.active {
+    display: flex;
+}
+.quality-title {
+    color: #aaa;
+    font-size: 12px;
+    padding: 6px 14px;
+}
+.quality-menu button {
+    width: 100%;
+    border: none;
+    background: transparent;
+    color: #fff;
+    text-align: left;
+    padding: 10px 14px;
+    font-size: 14px;
+    cursor: pointer;
+}
+.quality-menu button:active {
+    background: rgba(255, 255, 255, 0.15);
+}
+.quality-menu button.active {
+    color: #ff0000;
+    font-weight: bold;
+}
+
+/* --- Overlay Middle (Play / Skip) --- */
+.overlay-mid {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    z-index: 10;
+    pointer-events: auto;
+}
+.overlay-mid i {
+    font-size: 25px;
+    opacity: 0.9;
+    cursor: pointer;
+    background: rgba(0, 0, 0, 0.3);
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+}
+.overlay-mid i.main-play {
+    font-size: 55px;
+}
+
+/* --- Overlay Bottom (Time & Fullscreen) --- */
+.overlay-bot {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    font-size: 12px;
+    margin-bottom: 0px;
+}
+.time-wrapper {
+    position: relative;
+    bottom: 5px;
+    left: 3px;
+    color: white;
+    font-size: 12px;
+    pointer-events: auto;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 12px 12px;
+    border-radius: 30px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.show-controls .time-wrapper,
+.show-controls .icon-fullscreen {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* --- Progress Bar --- */
+.progress-container {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: rgba(255, 255, 255, 0.2);
+    z-index: 30;
+    pointer-events: none;
+}
+.progress-fill {
+    height: 100%;
+    background: #ff0000;
+    width: 0%;
+    position: relative;
+}
+
+/* --- Icon Fullscreen --- */
+.icon-fullscreen {
+    position: relative;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+    margin-right: 8px;
+    margin-bottom: 6px;
+    transition: transform 0.2s ease;
+    background: rgba(0, 0, 0, 0.3);
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+}
+
+/* --- Skip Button --- */
+.icon-skip-container {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.icon-skip-container i {
+    font-size: 2.5rem;
+}
+.skip-number {
+    position: absolute;
+    font-size: 0.65rem;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+/* --- Loading Spinner --- */
+.video-loading {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: putar 0.8s linear infinite;
+    display: flex;
+}
+@keyframes putar {
+    to { transform: rotate(360deg); }
+}
+
+/* =========================================================
+   FULLSCREEN STATES
+   ========================================================= */
+#vContainer:fullscreen,
+#vContainer:-webkit-full-screen,
+#vContainer:-ms-fullscreen {
+    width: 100vw !important;
+    height: 100vh !important;
+    background-color: #000 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    z-index: 99999 !important;
+}
+#vContainer:fullscreen video,
+#vContainer:-webkit-full-screen video {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 100vh !important;
+    object-fit: contain;
+}
+.fullscreen-mode {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background: #000 !important;
+}
+#vContainer {
+    transition: transform 0.25s ease, border-radius 0.25s ease, background 0.25s ease;
+}
+#vContainer.fullscreen-mode {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    z-index: 9999 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+#vContainer.fullscreen-mode video {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 100vh !important;
+}
+#vContainer.portrait-fullscreen {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    background: #000 !important;
+    z-index: 999999 !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    overflow: hidden;
+}
+#vContainer.portrait-fullscreen video,
+#vContainer.portrait-fullscreen iframe {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 100vh !important;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+}
+.snap-back {
+    transition: transform 0.3s ease, opacity 0.3s ease !important;
+}

@@ -1,0 +1,231 @@
+/* =========================================================
+   PORTRAIT MODE & LANDSCAPE MEDIA QUERY
+   Semua override posisi elemen player saat mode portrait.
+   ========================================================= */
+
+/* --- Progress Bar Pindah ke Bawah Layar --- */
+.mode-portrait .progress-container {
+    position: fixed;
+    bottom: -280px;
+    left: 2%;
+    right: 2%;
+    width: 96%;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    opacity: 0;
+}
+.mode-portrait.show-controls .progress-container {
+    opacity: 1;
+}
+.mode-portrait .progress-fill::after {
+    content: '';
+    position: absolute;
+    right: -7px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 9px;
+    height: 9px;
+    background: #ff0000;
+    border-radius: 50%;
+    box-shadow: 0 0 8px rgba(0,0,0,0.5);
+    display: block;
+}
+
+/* --- Time & Fullscreen Pindah ke Bawah --- */
+.mode-portrait .time-wrapper {
+    position: fixed;
+    bottom: -260px;
+    left: 5px;
+    top: auto;
+    color: #fff;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+.mode-portrait .icon-fullscreen {
+    position: fixed;
+    bottom: -270px;
+    right: 10px;
+    top: auto;
+    color: #fff;
+    font-size: 20px;
+}
+
+/* --- Overlay Top Pindah ke Atas Layar HP --- */
+.mode-portrait .overlay-top {
+    position: fixed;
+    top: -230px;
+    right: 5px;
+    opacity: 1;
+    visibility: visible;
+}
+.mode-portrait .top-right {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    color: #fff;
+}
+
+/* --- Judul & Channel Khusus Portrait --- */
+.mode-portrait.show-controls .judul-portrait-khusus {
+    display: flex !important;
+    flex-direction: column;
+    position: fixed;
+    bottom: 410px;
+    left: 3%;
+    width: 90%;
+    z-index: 9999999;
+    pointer-events: none;
+}
+.v-title-luar {
+    display: block !important;
+    width: 100%;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff !important;
+    line-height: 1.5 !important;
+    padding: 2px 0;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+}
+.v-channel-luar {
+    font-size: 11px;
+    font-weight: bold;
+    color: #fff !important;
+    margin-top: 2px;
+}
+
+/* --- Ikon Tambahan di Portrait --- */
+.mode-portrait.show-controls .ikon-tambahan-portrait {
+    display: flex !important;
+    position: fixed;
+    top: 530px;
+    left: 0;
+    width: 100%;
+    justify-content: left;
+    align-items: left;
+    padding: 10px 0;
+    z-index: 999999;
+    color: white;
+}
+.item-ikon {
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    font-weight: 800;
+    height: 50px;
+    margin: 0 15px;
+}
+.item-ikon i {
+    font-size: 20px;
+    opacity: 0.9;
+    cursor: pointer;
+}
+.item-ikon i:active {
+    transform: scale(0.9);
+    opacity: 0.6;
+}
+
+/* --- Pointer Events di Portrait --- */
+.mode-portrait .detail-scroll-content {
+    pointer-events: none !important;
+}
+.mode-portrait .player-wrapper {
+    touch-action: none !important;
+}
+.ikon-tambahan-portrait, .video-overlay {
+    pointer-events: auto !important;
+}
+.ikon-tambahan-portrait:active {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* =========================================================
+   LANDSCAPE ORIENTATION
+   ========================================================= */
+@media (orientation: landscape) {
+    .player-wrapper {
+        height: 100vh !important;
+        background: #000;
+    }
+    .progress-container,
+    .judul-portrait-khusus,
+    .video-overlay,
+    .ikon-tambahan-portrait {
+        display: flex !important;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.4s ease;
+        color: #fff;
+    }
+    .video-container.show-controls .progress-container,
+    .video-container.show-controls .judul-portrait-khusus,
+    .video-container.show-controls .video-overlay,
+    .video-container.show-controls .ikon-tambahan-portrait {
+        opacity: 1;
+        pointer-events: auto;
+    }
+    .ikon-tambahan-portrait {
+        position: absolute;
+        bottom: -20px;
+        left: 25px;
+        width: 100%;
+        justify-content: left;
+        z-index: 50;
+    }
+    .item-ikon {
+        display: flex;
+        align-items: left;
+        font-weight: 800;
+        height: 50px;
+        margin: 0 15px;
+    }
+    .item-ikon i {
+        font-size: 20px;
+        opacity: 0.9;
+        cursor: pointer;
+    }
+    .item-ikon i:active {
+        transform: scale(0.9);
+        opacity: 0.6;
+    }
+    .progress-container {
+        position: absolute;
+        bottom: 45px;
+        left: 0;
+        right: 0;
+        width: 100%;
+        height: 5px;
+        z-index: 45;
+    }
+    .overlay-bot {
+        position: absolute;
+        bottom: 55px;
+        left: 0;
+        width: 100%;
+        padding: 0 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 45;
+    }
+    .judul-portrait-khusus {
+        position: absolute;
+        bottom: 380px;
+        left: 20px;
+        display: block !important;
+        z-index: 45;
+    }
+    .top-right {
+        position: absolute;
+        top: 20px;
+        right: 25px;
+        display: flex;
+        gap: 20px;
+        z-index: 50;
+    }
+    .detail-scroll-content {
+        display: none !important;
+    }
+}

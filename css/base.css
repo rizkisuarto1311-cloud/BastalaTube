@@ -1,0 +1,58 @@
+/* =========================================================
+   BASE: Reset, Variables, Body & Transitions
+   ========================================================= */
+:root {
+    --bg-color: #f9f9f9;
+    --text-main: #030303;
+    --text-sub: #606060;
+    --accent-color: #000000;
+    --header-height: 10px;
+    --nav-height: 60px;
+    --yt-red: #ff0000;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff; /* Sesuai background aplikasi BasTala */
+    min-height: 100vh;
+}
+
+/* Mode Home: Konten Full Masuk ke Status Bar */
+.mode-home {
+    padding-top: 0; 
+}
+
+/* Mode Video Normal: Konten di bawah Status Bar */
+.mode-normal-video {
+    padding-top: 25px;
+    background-color: #000;
+}
+
+/* Mode Portrait: Fullscreen (Status Bar Hilang) */
+.mode-portrait-video {
+    padding-top: 0;
+    background-color: #000;
+}
+
+
+body {
+    background-color: #fff;
+    padding-bottom: 70px;
+    overflow-x: hidden;
+    overscroll-behavior-y: none;
+    scroll-behavior: auto;
+    padding-top: env(safe-area-inset-top);
+}
+
+.no-select {
+    user-select: none;
+    -webkit-user-select: none;
+}

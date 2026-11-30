@@ -1,0 +1,140 @@
+/* =========================================================
+   SEARCH OVERLAY & SEARCH RESULTS
+   ========================================================= */
+.search-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    transform: translateX(100%);
+    transition: transform 0.4s ease;
+    overflow: hidden;
+    background-color: #ffffff !important;
+    z-index: 99999 !important;
+}
+.search-overlay.active {
+    transform: translateX(0);
+    height: 100vh;
+}
+
+.search-container {
+    pointer-events: auto;
+    background: #fff;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    padding-top: 50px;
+    border-bottom: 1px solid #eee;
+    gap: 10px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: auto;
+    box-sizing: border-box;
+    z-index: 10005;
+}
+
+#searchForm {
+    flex: 1;
+    display: flex;
+    min-width: 0;
+}
+
+#searchInput {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: #f2f2f2;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 16px;
+    width: 100%;
+}
+#searchInput::-webkit-search-decoration,
+#searchInput::-webkit-search-cancel-button,
+#searchInput::-webkit-search-results-button,
+#searchInput::-webkit-search-results-decoration {
+    display: none;
+}
+
+/* --- HASIL PENCARIAN --- */
+#searchResults {
+    height: calc(100vh - 110px) !important;
+    overflow-y: auto !important;
+    padding-top: 10px !important;
+    padding-bottom: 50px !important;
+    background-color: #ffffff !important;
+}
+
+#searchResults .video-card {
+    display: flex;
+    padding: 10px 15px;
+    border-bottom: 1px solid #f2f2f2;
+    min-height: auto;
+    cursor: pointer;
+}
+#searchResults .video-card:active {
+    background-color: #f9f9f9;
+}
+
+#searchResults .thumb-container {
+    display: none;
+}
+
+#searchResults .v-details {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 0;
+    width: 100%;
+}
+#searchResults .v-avatar-container {
+    width: 80px;
+    height: 50px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+#searchResults .v-avatar-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: none;
+    border-radius: 8px;
+}
+#searchResults .v-text {
+    flex: 1;
+    min-width: 0;
+}
+#searchResults .video-title {
+    font-size: 14px;
+    font-weight: 600;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    white-space: normal;
+    margin-bottom: 4px;
+    line-height: 1.3;
+}
+#searchResults .v-text p {
+    font-size: 11px;
+    color: #606060;
+    margin-top: 2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+#searchResults .menu-btn {
+    display: none;
+}
+#searchResults .no-result {
+    text-align: center;
+    padding: 40px 20px;
+    color: #606060;
+    font-size: 14px;
+}

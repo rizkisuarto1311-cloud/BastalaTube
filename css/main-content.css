@@ -1,0 +1,16 @@
+/* =========================================================
+   MAIN CONTENT WRAPPER
+   ========================================================= */
+.main-content {
+    width: 100%;
+    max-width: 100%;
+    padding-top: 150px;
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s;
+    box-sizing: border-box;
+}
+
+.main-content.search-active {
+    position: relative;
+    transform: translateX(0);
+    opacity: 1;
+}

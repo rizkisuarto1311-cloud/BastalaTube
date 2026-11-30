@@ -1,0 +1,46 @@
+.categories {
+    display: flex;
+    overflow-x: auto;
+    padding: 10px 8px;
+    gap: 10px;
+    z-index: 2000;
+    border-bottom: 1px solid #eee;
+    scrollbar-width: none;
+}
+
+.categories::-webkit-scrollbar {
+    display: none;
+}
+
+.categories:active {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.menu-container {
+  flex-shrink: 0;
+}
+
+.menu-category {
+  padding: 10px 15px;
+  background: #f2f2f2;
+  border: none;
+  width: 45px;
+  height: 40px;
+  border-radius: 8px;
+  -webkit-text-stroke: 1px #0f0f0f;
+}
+
+.chip {
+    padding: 7px 15px;
+    border-radius: 8px;
+    border: none;
+    background: #f2f2f2;
+    white-space: nowrap;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.chip.active {
+    background: #000;
+    color: #fff;
+}
