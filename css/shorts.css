@@ -10,15 +10,23 @@
 
 /* Item Video */
 .short-item {
-  position: relative;
-  width: 100%;
-  height: 100vh;
-  scroll-snap-align: start;
+  position: relative; 
+  width: 100%; 
+  height: 100vh; 
+  scroll-snap-align: start; 
   background: #000;
+  overflow: hidden; /* Mencegah scrollbar muncul karena trik iframe */
 }
 
 /* Video Fullscreen */
-.short-item video, 
+.short-item video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Memotong pinggiran video agar pas di layar */
+  position: absolute;
+  top: 0;
+  left: 0;
+}
 .short-item iframe {
   position: absolute;
   top: -50px;
