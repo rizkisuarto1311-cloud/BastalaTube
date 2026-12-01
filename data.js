@@ -225,10 +225,10 @@ const videoLibrary = [
     },
     {
         id: "v33",
-        title: "Angkat Telepon - Lagu Anak dan Balita Indonesia",
+        title: "Lagu Anak Indonesia | Pesawat",
         category: "Musik",
-        youtubeId: "4uSO1cvIgUE",
-        duration: "1.34"
+        youtubeId: "mktGJecvioA",
+        duration: "3.22"
     },
     {
         id: "v34",
@@ -246,10 +246,10 @@ const videoLibrary = [
     },
     {
         id: "v36",
-        title: "Kelinci - Lagu Anak dan Balita Indonesia",
+        title: "Naik Kereta Api 🚂 Tut Tut Tut! Oh Senenagnya | Lagu Anak Indonesia",
         category: "Musik",
-        youtubeId: "iQveewJMQB4",
-        duration: "1.56"
+        youtubeId: "v9gW81_8z1A",
+        duration: "4.18"
     },
     {
         id: "v37",
@@ -267,10 +267,10 @@ const videoLibrary = [
     },
     {
         id: "v39",
-        title: "3 Kata Ajaib - Lagu Anak dan Balita Indonesia",
-        category: "Musik",
-        youtubeId: "OQj_lMWPyiA",
-        duration: "1.37"
+        title: "NUSSA : DAHSYATNYA BASMALAH",
+        category: "Kartun",
+        youtubeId: "HMuxy1xS5J0",
+        duration: "3.08"
     },
     {
         id: "v40",
@@ -281,10 +281,10 @@ const videoLibrary = [
     },
     {
         id: "v41",
-        title: "Ayo Menyanyi - Lagu Anak dan Balita Indonesia",
+        title: "Ayo Bermain Bola⚽ | Lagu Anak Balita Indonesia Terbaru dan Ceria",
         category: "Musik",
-        youtubeId: "mC5NdmijIxo",
-        duration: "2.30"
+        youtubeId: "8Uav7sPYmm8",
+        duration: "2.48"
     },
     {
         id: "v42",
@@ -316,17 +316,17 @@ const videoLibrary = [
     },
     {
         id: "v46",
-        title: "Oh Koki - Lagu Anak dan Balita Indonesia",
+        title: "Lagu Anak Anak | ⚽Bola 🏀 | BaLiTa",
         category: "Musik",
-        youtubeId: "8iAXIm3OdjQ",
-        duration: "1.41"
+        youtubeId: "unYSCmoPv1M",
+        duration: "2.39"
     },
     {
         id: "v47",
-        title: "Bergerak Bersama - Lagu Anak dan Balita Indonesia",
+        title: "Si Kancil Anak Nakal🥒 | Lagu Anak Indonesia | Animasi 3D Lucu 🎵 | Animasi 3D Anak Populer | De Ahlam",
         category: "Musik",
-        youtubeId: "KIPXl8rajOY",
-        duration: "1.25"
+        youtubeId: "wzQqJ0S5mv4",
+        duration: "3.27"
     },
     {
         id: "v48",
@@ -344,10 +344,10 @@ const videoLibrary = [
     },
     {
         id: "v50",
-        title: "Roda di Bis Berputar - Lagu Anak dan Balita Indonesia ",
+        title: "Main Bola",
         category: "Musik",
-        youtubeId: "https://res.cloudinary.com/dhhlkytkc/video/upload/v1790114410/vidssave.com_Bus_Hewan_Lucu___Roda_di_Bis___Wheels_on_the_Bus___Lagu_Anak-anak_Seru___LiaChaCha_Bahasa_Indonesia_720p_gi7ftf.mp4",
-        duration: "15.19"
+        youtubeId: "OneuBe7fxGY",
+        duration: "2.22"
     },
     {
         id: "v51",
